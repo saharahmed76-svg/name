@@ -1,0 +1,227 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "4ee57ad052445de6bb2eacf2ff571a5b"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/mrw",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/mrw/index.html",
+        "type": "file",
+        "md5": "6c058bc07bab9c25486f1c334bb8211b"
+    },
+    {
+        "path": "discover-how-to-learn-quran-recitation-online-and-strengthen-your-connection-with-allah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discover-how-to-learn-quran-recitation-online-and-strengthen-your-connection-with-allah/index.html",
+        "type": "file",
+        "md5": "2c144715b6deee0d8d1480fbb33654d4"
+    },
+    {
+        "path": "discover-the-best-website-to-learn-quran-online-free",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discover-the-best-website-to-learn-quran-online-free/index.html",
+        "type": "file",
+        "md5": "817b1c628d926d6288b718c933419d08"
+    },
+    {
+        "path": "explore-the-best-website-to-learn-quran-online-free-and-begin-your-journey-of-faith",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/explore-the-best-website-to-learn-quran-online-free-and-begin-your-journey-of-faith/index.html",
+        "type": "file",
+        "md5": "6ab2ce8de81a5722e1f3f6731ea6c3ba"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "b164beec0e3fd1a0159766f2f2160a6e"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "94b132e80da0325214e85f2d52a3e3cc"
+    },
+    {
+        "path": "find-guidance-and-knowledge-through-the-best-website-to-learn-quran-online-free",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/find-guidance-and-knowledge-through-the-best-website-to-learn-quran-online-free/index.html",
+        "type": "file",
+        "md5": "60216be2abe2ce16290cbb57c1ac713f"
+    },
+    {
+        "path": "how-to-learn-quran-recitation-online-and-master-the-words-of-allah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/how-to-learn-quran-recitation-online-and-master-the-words-of-allah/index.html",
+        "type": "file",
+        "md5": "f7c8a5a4752e3f4a697aa5f2f0d2b0cc"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "56622bca2e9eaa4f622fa7a724aee987"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/mwqaa-mSHf.jpg",
+        "type": "file",
+        "md5": "a8992742f26a36e38fac82ce859083f0"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/mwqaa-mSHf-2xl.jpg",
+        "type": "file",
+        "md5": "1cf4bc2e7b82de1bcfc61aca720b17dc"
+    },
+    {
+        "path": "/media/website/responsive/mwqaa-mSHf-lg.jpg",
+        "type": "file",
+        "md5": "1cf4bc2e7b82de1bcfc61aca720b17dc"
+    },
+    {
+        "path": "/media/website/responsive/mwqaa-mSHf-md.jpg",
+        "type": "file",
+        "md5": "cd4487b907be4caaa2b59256c57afcd5"
+    },
+    {
+        "path": "/media/website/responsive/mwqaa-mSHf-sm.jpg",
+        "type": "file",
+        "md5": "630efcf7cfd8d27f3fcda15e79754bb1"
+    },
+    {
+        "path": "/media/website/responsive/mwqaa-mSHf-xl.jpg",
+        "type": "file",
+        "md5": "1cf4bc2e7b82de1bcfc61aca720b17dc"
+    },
+    {
+        "path": "/media/website/responsive/mwqaa-mSHf-xs.jpg",
+        "type": "file",
+        "md5": "d5a87cd1093575299a9d6bd2982a05bb"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "c95512d48b0f8b55d737cb866c24955b"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "bda5c0a1c75571a17f0c075a4f04c931"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "965c12ad66d189aecc57b3341351ceef"
+    }
+]

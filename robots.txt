@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://name-d6h.pages.dev/sitemap.xml
